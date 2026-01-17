@@ -1,0 +1,24 @@
+
+{% extends 'base.html' %}
+
+{% block title %}
+home
+{% endblock title %}
+
+{% block content %}
+<br>
+{% if request.user.is_authenticated %}
+  <h1>{{user}} stay connect with friends</h1>
+
+{% else %}
+  <h1>{{message}}</a></h1>
+{% endif %}
+{% endblock content %}
+
+{% block scripts %}
+<script>
+$(document).ready(function(){
+    console.log('working')
+})
+</script>
+{% endblock scripts %}

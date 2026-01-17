@@ -1,0 +1,38 @@
+{% extends 'base2.html' %}
+
+{% block title %}
+
+search
+
+
+{% endblock title %}
+
+{% block content %}
+
+  {% for data in data %}
+    {% if data.is_empty %}
+    
+    <h1>no user </h1>
+    
+    {% else %}
+
+    <div class="ui segment">
+        <div class="ui grid">
+            <div class="row">
+                <div class="three wide column">
+                    <img class="ui small circular image" src={{data.avatar.url}}>
+                </div>
+                <div class="thirteen wide column">
+                    <h3>{{data.user}}</h3>
+                    <p>{{data.bio}}</p>
+                    <a href={{data.get_absolute_url}}><button class="ui primary button mb-5 w-big">See profile</button></a>
+                    <br>                        
+                </div>
+
+            </div>
+        </div>
+    </div>
+    {% endif %}
+       
+    {% endfor %}
+{% endblock content %}
