@@ -22,7 +22,6 @@ Goodbuddies focuses on lowering friction for older adults and first-time social 
 
 ![Goodbuddies Sign-In Screen](SociaX-main/senior-assistance.png)
 
-> Tip: Save your uploaded screenshot at `senior-assistance.png` (or under `screenshots/` and update the path above) so GitHub renders it directly in the README.
 
 ## Technologies Used
 
